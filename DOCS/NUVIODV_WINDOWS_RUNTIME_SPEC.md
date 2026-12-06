@@ -63,6 +63,20 @@ Required acceptance: the complete pinned hosted build and native contracts,
 actual Windows API and GPU-next SDR/P5/P8.1 qualification, normal publication,
 and independent artifact/hash/source/lock/license checks.
 
+Qualification is verified: original run 47637180426 succeeds on the first attempt
+(build and Windows jobs), with 16/0 native tests (1 skip) and actual Windows WARP
+GPU-next SDR/P5/P8.1 (both DV profiles detected, dolbyvision matrix). Normal
+nuviodv-windows-dv.7 targets exact source caa465700a377dddd4f9d812930484fabfbc9482.
+Independently retrieved ZIP SHA-256
+778a552c0f44e03deea86da05fd916c713a1c55a190163f8a3c6efe37ca093c8 matches SHA256SUMS;
+DLL 453a553be0c9778378371248bb3b1b32c61f1a884a06741792fd80a88b81c7c5 matches the
+verification report (client API 131079 / 2.7). Manifest and sources keep
+libplacebo c93aa134; dependency licenses, CLI, headers and import library are
+present; the three screenshot hashes match and the inspected frames are a valid
+SDR gradient and correctly mapped furnace frames for both DV profiles. No hardware
+HDR signaling, FEL or long-playback certification is claimed. App DLL pins are not
+promoted.
+
 ### 2026-11-25 recurring maintenance
 
 Authority: the Claude-owned NuvioDV maintenance task (taken over from Codex on

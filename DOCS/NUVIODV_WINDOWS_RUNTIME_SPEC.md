@@ -42,6 +42,27 @@ Android library and NuvioMobileDV integration are now explicitly included.
 
 ## Execution and reconciliation
 
+### 2026-12-06 upstream watch
+
+Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream (replaced the
+3-day heartbeat on 2026-12-04). Canonical D:\Projects\mpv stays on
+nuviodv-animejanai; master is maintained in disposable worktree
+D:\Temp\nuviodv-mpv-1206, removed through transactional-cleanup after the push.
+
+Conflict-free normal merge of seven upstream commits through inspected
+2a106158fb: demux_mkv zlib content-encoding buffer reuse/geometric growth, and a
+Vulkan context/hwdec_vulkan refactor (mpvk_ctx lookup through the ra, no required
+pl_vk_inst, extra queue families). No meson, dependency-minimum or owned
+cross-build change; the Windows app renders through D3D11 GPU-next, but these
+sources are compiled into libmpv, so the full pinned build and qualification are
+required. No compatibility reason to change the pinned image, FFmpeg,
+libplacebo/c93aa134 or any dependency. Only the native release counter advances
+to nuviodv-windows-dv.7. App DLL/MVTools/AAR pins are unchanged.
+
+Required acceptance: the complete pinned hosted build and native contracts,
+actual Windows API and GPU-next SDR/P5/P8.1 qualification, normal publication,
+and independent artifact/hash/source/lock/license checks.
+
 ### 2026-11-25 recurring maintenance
 
 Authority: the Claude-owned NuvioDV maintenance task (taken over from Codex on

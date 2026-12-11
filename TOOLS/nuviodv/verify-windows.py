@@ -55,6 +55,8 @@ def verify(archive, backend='warp'):
     runtime = extracted / 'nuviodv-windows-x64'
     manifest = json.loads((runtime / 'manifest.json').read_text())
     dll = runtime / 'libmpv-2.dll'
+    if sys.platform != 'win32':
+        raise RuntimeError('libmpv verification requires Windows')
     dll_directory = os.add_dll_directory(str(runtime))
     mpv = C.CDLL(str(dll))
     mpv.mpv_client_api_version.restype = C.c_ulong

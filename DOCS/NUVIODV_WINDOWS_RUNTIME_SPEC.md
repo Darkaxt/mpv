@@ -42,6 +42,24 @@ Android library and NuvioMobileDV integration are now explicitly included.
 
 ## Execution and reconciliation
 
+### 2026-12-11 upstream watch
+
+Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical
+D:\Projects\mpv stays on nuviodv-animejanai; master is maintained in disposable
+worktree D:\Temp\mpv-sync-2973caf, removed after the push.
+
+Conflict-free normal merge of three upstream commits through 2973cafcd2:
+mp_pts_unround() in common, vo_gpu_next queueing frames at un-rounded timestamps,
+and vo_gpu_next no longer holding the DR lock while destroying a buffer (OpenGL
+VO deadlock). The fork carries no changes of its own in common/common.h,
+player/video.c or video/out/gpu_next/video.c. No meson, dependency or owned build
+change; every pin, the image digest and libplacebo c93aa134 are retained. Only the
+native release counter advances to nuviodv-windows-dv.8. App DLL pins unchanged.
+
+Required acceptance: the complete pinned hosted build and native contracts,
+actual Windows API and GPU-next SDR/P5/P8.1 qualification, normal publication,
+and independent artifact/hash/source/lock/license checks.
+
 ### 2026-12-06 upstream watch
 
 Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream (replaced the

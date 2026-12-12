@@ -42,6 +42,25 @@ Android library and NuvioMobileDV integration are now explicitly included.
 
 ## Execution and reconciliation
 
+### 2026-12-12 upstream watch
+
+Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical
+D:\Projects\mpv stays on nuviodv-animejanai; master is maintained in disposable
+worktree D:\Temp\mpv-sync-55de5f1, removed after the push.
+
+Conflict-free normal merge of two upstream commits through 55de5f1627
+(8093e94f5a, 55de5f1627): chmap_avchannel converts custom-order AVChannelLayouts
+to channel maps and describes maps not in native order with a custom order
+(audio/aframe.c, audio/chmap_avchannel.c/.h, filters/f_lavfi.c, test/chmap.c).
+The fork carries no changes of its own in these files. No meson, dependency or
+owned build change; every pin, the image digest and libplacebo c93aa134 are
+retained. Only the native release counter advances to nuviodv-windows-dv.9. App
+DLL pins unchanged.
+
+Required acceptance: the complete pinned hosted build and native contracts,
+actual Windows API and GPU-next SDR/P5/P8.1 qualification, normal publication,
+and independent artifact/hash/source/lock/license checks.
+
 ### 2026-12-11 upstream watch
 
 Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical

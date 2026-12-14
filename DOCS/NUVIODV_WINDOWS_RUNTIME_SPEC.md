@@ -61,6 +61,20 @@ Required acceptance: the complete pinned hosted build and native contracts,
 actual Windows API and GPU-next SDR/P5/P8.1 qualification, normal publication,
 and independent artifact/hash/source/lock/license checks.
 
+Qualification is verified: original run 49409253891 succeeds on the first attempt
+(build and Windows jobs), with 16/0 native tests and actual Windows WARP GPU-next
+SDR/P5/P8.1 (both DV profiles detected, dolbyvision matrix). Normal
+nuviodv-windows-dv.10 targets exact source 7357abe750aba05e87558a663e94561f6d55af4f.
+Independently retrieved ZIP SHA-256
+0f132bd66cfd3f34d25c05593738f7ac5fb69f8e7da73ea4372b90310a119724 matches SHA256SUMS
+and GitHub's asset digest; DLL adb38b75a84aa709c92eaa636427263a6a8847b192026f412a0774ccd437f032
+matches the verification report (client API 131079 / 2.7). Manifest keeps the image
+digest, FFmpeg/libplacebo pins and c93aa134; dependency licenses, CLI, headers and
+import library are present; the three screenshot hashes match and the inspected
+frames are a valid SDR gradient and correctly mapped furnace frames for both DV
+profiles. No hardware HDR signaling, FEL or long-playback certification is claimed.
+App DLL pins are not promoted.
+
 ### 2026-12-12 upstream watch
 
 Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical

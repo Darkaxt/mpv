@@ -42,12 +42,29 @@ Android library and NuvioMobileDV integration are now explicitly included.
 
 ## Execution and reconciliation
 
+### 2026-12-15 upstream watch
+
+Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical
+D:\Projects\mpv stays on nuviodv-animejanai; master is maintained in disposable
+worktree D:\Temp\nuviodv-mpv-sync-9880c3f, removed after the push.
+
+This conflict-free normal merge takes 9880c3f7a5 (video/out/gpu_next/context.c,
+vo_gpu_next.c): with an OpenGL context, GPU-next now presents through
+pl_swapchain_swap_buffers, so --swapchain-depth takes effect and the per-frame
+fence no longer leaks (#15099). Other GPU APIs keep the same swap call. The fork
+carries no changes of its own in these files. No meson, dependency or owned build
+change; every pin, the image digest and libplacebo c93aa134 are retained. Only the
+native release counter advances to nuviodv-windows-dv.11. App DLL pins unchanged.
+
+Required acceptance: the complete pinned hosted build and native contracts,
+actual Windows API and GPU-next SDR/P5/P8.1 qualification, normal publication,
+and independent artifact/hash/source/lock/license checks.
+
 ### 2026-12-14 upstream watch
 
 Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical
 D:\Projects\mpv stays on nuviodv-animejanai; master is maintained in disposable
-worktree D:\Temp
-uviodv-mpv-sync-412645e, removed after the push.
+worktree D:\Temp\nuviodv-mpv-sync-412645e, removed after the push.
 
 Earlier on 2026-12-14, 60be05fe34 merged five macOS CI-only upstream commits
 through 075e1ff437 without a rebuild. This conflict-free normal merge takes

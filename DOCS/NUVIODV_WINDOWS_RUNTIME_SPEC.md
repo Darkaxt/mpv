@@ -42,6 +42,28 @@ Android library and NuvioMobileDV integration are now explicitly included.
 
 ## Execution and reconciliation
 
+### 2026-12-16 upstream watch
+
+Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical
+D:\Projects\mpv stays on nuviodv-animejanai; master is maintained in disposable
+worktree D:\Temp\nuviodv-mpv-sync-af46702, removed after the push.
+
+This conflict-free normal merge takes seven upstream commits through af46702b05
+(player/command.c, video/out/gpu/video.[ch], video/out/gpu_next/video.c,
+video/out/vo.h, docs): GPU-next --interpolation=motion with its motion-estimation
+options and vo-passes reporting, the performance-data pass limit raised to 128,
+and unknown render stages no longer aborting. The motion code is compiled only
+for libplacebo API >= 418 (one stage name for >= 391); the pinned libplacebo
+9fabf6d5 provides API 387, so motion interpolation is not available in this
+build and the pin is deliberately kept (no request to raise it). The fork carries
+no changes of its own in these files. No meson, dependency or owned build change;
+every pin, the image digest and libplacebo c93aa134 are retained. Only the native
+release counter advances to nuviodv-windows-dv.12. App DLL pins unchanged.
+
+Required acceptance: the complete pinned hosted build and native contracts,
+actual Windows API and GPU-next SDR/P5/P8.1 qualification, normal publication,
+and independent artifact/hash/source/lock/license checks.
+
 ### 2026-12-15 upstream watch
 
 Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical

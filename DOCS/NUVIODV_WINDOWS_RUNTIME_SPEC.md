@@ -42,6 +42,27 @@ Android library and NuvioMobileDV integration are now explicitly included.
 
 ## Execution and reconciliation
 
+### 2026-12-21 upstream watch
+
+Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical
+D:\Projects\mpv stays on nuviodv-animejanai; master is maintained in disposable
+worktree D:\Temp
+uviodv-mpv-sync-af4a2cd, removed after the push.
+
+Earlier merges 2b6bc09317 and 83dfa3420b took CI-only upstream commits (through
+489823608d) without a rebuild. This conflict-free normal merge takes six upstream
+commits through af4a2cd749 (video/out/gpu_next/video.c, DOCS/man/options.rst):
+GPU-next respects --use-embedded-icc-profile, takes the source color space from an
+embedded ICC profile and keeps its sRGB curve, and preserves sRGB shadows with sRGB
+display profiles. The fork carries no changes of its own in these files. No meson,
+dependency or owned build change; every pin, the image digest and libplacebo
+c93aa134 are retained. Only the native release counter advances to
+nuviodv-windows-dv.13. App DLL pins unchanged.
+
+Required acceptance: the complete pinned hosted build and native contracts,
+actual Windows API and GPU-next SDR/P5/P8.1 qualification, normal publication,
+and independent artifact/hash/source/lock/license checks.
+
 ### 2026-12-16 upstream watch
 
 Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical

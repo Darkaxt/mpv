@@ -42,6 +42,27 @@ Android library and NuvioMobileDV integration are now explicitly included.
 
 ## Execution and reconciliation
 
+### 2026-12-27 upstream watch
+
+Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical
+D:\Projects\mpv stays on nuviodv-animejanai; master is maintained in disposable
+worktree D:\Temp\nuviodv-mpv-sync-5338090, removed after the push.
+
+Earlier merges a8c08037d4 (manual typo) and 20cd0c529d (Wayland only) took no
+rebuild. This conflict-free normal merge takes seven upstream commits through
+5338090dfa. filters/f_swresample.c/.h: the default resampling filter is 32 taps
+(maximum 256), linear interpolation is on, and 8/16 bit audio is resampled in
+floating point. video/out/gpu_next/video.c: overlays use the color space of the
+rendered frame, including Dolby Vision, and are updated after the frame queue. The
+rest is CI and the manual. The fork carries no changes of its own in these files.
+No meson, dependency or owned build change; every pin, the image digest and
+libplacebo c93aa134 are retained. Only the native release counter advances to
+nuviodv-windows-dv.14. App DLL pins unchanged.
+
+Required acceptance: the complete pinned hosted build and native contracts,
+actual Windows API and GPU-next SDR/P5/P8.1 qualification, normal publication,
+and independent artifact/hash/source/lock/license checks.
+
 ### 2026-12-21 upstream watch
 
 Authority: the Claude-owned Reframe watch nuviodv-mpv-upstream. Canonical

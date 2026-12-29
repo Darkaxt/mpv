@@ -40,6 +40,19 @@ Android library and NuvioMobileDV integration are now explicitly included.
   the published APK and native payload. Do not silently claim device playback
   validation or access an Android endpoint without its managed workflow.
 
+## Release tag
+
+From the build after nuviodv-windows-dv.14 on, the tag is `<mpv version of upstream>.<n>`: the
+numbers in `MPV_VERSION` and our count, without a word or a leading `v`. The next one is 0.42.0.15.
+`<n>` goes up by one with every release, has no upper limit, and restarts at 1 when upstream's mpv
+version changes. The Dolby Vision builds (branch master) and the AnimeJaNai builds (branch
+nuviodv-animejanai, up to nuviodv-windows-ajn.3) share this count. Set the tag as `release` in
+`TOOLS/nuviodv/sources.json` before the build, because the package manifest records it; `kind` there says
+which build it is and decides the title, the notes and whether the release becomes Latest. `publish.py` refuses
+any other form, a tag that exists, and a number not above the published ones. `publish.py`,
+`release_tag.py` and `test_publish.py` are the same on both branches; change them together. Published tags and the
+applications' pins stay as they are.
+
 ## Execution and reconciliation
 
 ### 2026-11-11 scheduled maintenance

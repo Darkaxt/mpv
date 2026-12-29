@@ -40,6 +40,16 @@ Android library and NuvioMobileDV integration are now explicitly included.
   the published APK and native payload. Do not silently claim device playback
   validation or access an Android endpoint without its managed workflow.
 
+## Release tag
+
+From the build after nuviodv-windows-dv.14 on, the tag is `<mpv version of upstream>.<n>`: the
+numbers in `MPV_VERSION` and our count, without a word or a leading `v`. The next one is 0.42.0.15.
+`<n>` goes up by one with every release, has no upper limit, and restarts at 1 when upstream's mpv
+version changes. Set it as `release` in `TOOLS/nuviodv/sources.json` before the build, because the
+package manifest records it; `publish.py` refuses any other form. The AnimeJaNai builds
+(nuviodv-windows-ajn.N, branch nuviodv-animejanai) are releases of the same repository and take the next free
+number of the same count. Published tags and the applications' pins stay as they are.
+
 ## Execution and reconciliation
 
 ### 2026-12-27 upstream watch
